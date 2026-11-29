@@ -73,7 +73,7 @@ ResolutionSwitcher/
 
 This project is licensed under the MIT License.
 
-Copyright (c) [2026] [Theowu10-sys]
+Copyright (c) [2026] [vcswu]
 
 See the [LICENSE](LICENSE) file for details.
 
