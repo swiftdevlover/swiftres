@@ -3,6 +3,10 @@
 A lightweight Windows application for quickly switching between custom screen resolutions using keyboard shortcuts.
   >vibecoded!!
 
+## Virustotal
+
+Swiftres contains no viruses. You can check in this [Virustotal](https://www.virustotal.com/gui/file/e8fedab87b7bbc926f6696616ec4cc22569c6e7ce217f23d14bb321bd0ffc6a7) result or Check for yourself
+
 ## Features
 
 - **Custom Resolutions** – Add and remove your own resolution profiles.
