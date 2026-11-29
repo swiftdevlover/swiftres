@@ -1,4 +1,4 @@
-# FastReso
+# SwiftRes
 
 A lightweight Windows application for quickly switching between custom screen resolutions using keyboard shortcuts.
 
