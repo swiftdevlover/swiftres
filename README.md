@@ -8,7 +8,7 @@ A lightweight Windows application for quickly switching between custom screen re
 - **Global Hotkeys** – Apply resolutions using customizable keyboard shortcuts.
 - **System Tray** – Minimize the application to the system tray.
 - **Save Settings** – Automatically saves profiles and hotkeys in `settings.ini`.
-- **Lightweight** – Built with native C++ and the Windows API.
+- **Lightweight** – Built with native C++ and the Windows API. Takes only 1.5-3 Mb.
 
 ## Default Resolution Profiles
 
