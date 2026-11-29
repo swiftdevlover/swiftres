@@ -1,11 +1,11 @@
 # SwiftRes
 
 A lightweight Windows application for quickly switching between custom screen resolutions using keyboard shortcuts.
-  >vibecoded!!
+  >semi vibecoded!!
 
 ## Virustotal
 
-Swiftres contains no viruses. You can check in this [Virustotal](https://www.virustotal.com/gui/file/e8fedab87b7bbc926f6696616ec4cc22569c6e7ce217f23d14bb321bd0ffc6a7) result or Check for yourself
+Swiftres contains no viruses. You can check in this [Virustotal](https://www.virustotal.com/gui/file/ffaa69135d554eba4083b8236003ed01e975a38d6d1a39bc4e5fd587a78c259c) result or Check for yourself
 
 ## Features
 
@@ -30,35 +30,15 @@ Swiftres contains no viruses. You can check in this [Virustotal](https://www.vir
 - Compatible display and graphics driver
 - MinGW-w64 (UCRT64) for compiling from source
 
-## Build Instructions
+## Recommended Installation
 
-1. Install MSYS2 and the UCRT64 GCC compiler.
-2. Clone or download this repository.
-3. Open the MSYS2 UCRT64 terminal.
-4. Navigate to the project folder:
+For the best experience, place SwiftRes.exe in its own folder instead of running it directly from Downloads.
 
-```bash
-cd /c/Users/YourName/Desktop/ResolutionSwitcher
-```
+Why??
 
-5. Run the build script:
-
-```bash
-./build.bat
-```
-
-6. After a successful build, run `ResolutionSwitcher.exe`.
-
-## Project Structure
-
-```text
-ResolutionSwitcher/
-├── src/
-│   └── main.cpp
-├── build.bat
-├── README.md
-└── settings.ini
-```
+- settings.ini is automatically created in the same folder as SwiftRes.exe.
+- Keeps your settings organized.
+- Makes it easier to manage or move SwiftRes.
 
 ## Usage
 
