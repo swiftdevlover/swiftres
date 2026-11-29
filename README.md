@@ -23,6 +23,7 @@ Swiftres contains no viruses. You can check in this [Virustotal](https://www.vir
 | 1440 × 1080 | Ctrl + Alt + F6 |
 | 1280 × 1080 | Ctrl + Alt + F7 |
 | 1080 × 1080 | Ctrl + Alt + F9 |
+  > Costumizable!!
 
 ## Requirements
 
