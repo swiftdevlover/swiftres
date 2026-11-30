@@ -5,7 +5,7 @@ A lightweight Windows application for quickly switching between custom screen re
 
 ## Virustotal
 
-Swiftres contains no viruses. You can check in this [Virustotal](https://www.virustotal.com/gui/file/ffaa69135d554eba4083b8236003ed01e975a38d6d1a39bc4e5fd587a78c259c) result or Check for yourself
+SwiftRes contains no viruses. I will put the VirusTotal link on each release
 
 ## Features
 
@@ -13,7 +13,7 @@ Swiftres contains no viruses. You can check in this [Virustotal](https://www.vir
 - **Global Hotkeys** – Apply resolutions using customizable keyboard shortcuts.
 - **System Tray** – Minimize the application to the system tray.
 - **Save Settings** – Automatically saves profiles and hotkeys in `settings.ini`.
-- **Lightweight** – Built with native C++ and the Windows API. Takes only 1.5-3 Mb.
+- **Lightweight** – Built with native C++ and the Windows API. Takes only 1-5 Mb.
 
 ## Default Resolution Profiles
 
