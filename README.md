@@ -19,7 +19,6 @@ SwiftRes contains no viruses. I will put the VirusTotal link on each release
 
 - Windows 10 or Windows 11
 - Compatible display and graphics driver
-- MinGW-w64 (UCRT64) for compiling from source
 
 ## Recommended Installation
 
