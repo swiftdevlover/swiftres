@@ -23,13 +23,15 @@ SwiftRes contains no viruses. I will put the VirusTotal link on each release
 
 ## Recommended Installation
 
-For the best experience, place SwiftRes.exe in its own folder instead of running it directly from Downloads.
+For the best experience, place SwiftRes.exe (portable) in its own folder instead of running it directly from Downloads.
 
 Why??
 
 - settings.ini is automatically created in the same folder as SwiftRes.exe.
 - Keeps your settings organized.
 - Makes it easier to manage or move SwiftRes.
+
+Or use the `Installer` for easier setup
 
 ## Usage
 
