@@ -15,16 +15,6 @@ SwiftRes contains no viruses. I will put the VirusTotal link on each release
 - **Save Settings** – Automatically saves profiles and hotkeys in `settings.ini`.
 - **Lightweight** – Built with native C++ and the Windows API. Takes only 1-5 Mb.
 
-## Default Resolution Profiles
-
-| Resolution | Hotkey |
-|---|---|
-| 1568 × 1080 | Ctrl + Alt + F5 |
-| 1440 × 1080 | Ctrl + Alt + F6 |
-| 1280 × 1080 | Ctrl + Alt + F7 |
-| 1080 × 1080 | Ctrl + Alt + F9 |
-  > Costumizable!!
-
 ## Requirements
 
 - Windows 10 or Windows 11
